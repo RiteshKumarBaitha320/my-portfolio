@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f6f1e8"><meta name="description" content="Ritesh Kumar Baitha — Computer Engineering graduate and MERN stack developer building thoughtful web experiences.">
+<meta name="theme-color" content="#f6f1e8"><meta name="description" content="Ritesh Kumar Baitha — Computer Engineering graduate and full-stack developer focused on building thoughtful, responsive web applications with the MERN stack.">
 <title>Ritesh Kumar Baitha — Full-Stack Developer</title>
- <link rel="icon" type="png" href="favicon.png">
+ <link rel="icon" type="image/png" href="images/favicon.png">
 <style>
 :root{color-scheme:light;--bg:#f6f1e8;--paper:#fffdf8;--soft:#efe6d9;--ink:#302820;--muted:#756b60;--line:#e6ddd0;--brown:#8c6c4f;--deep:#654b35;--accent:#bc8b5e;--side:250px;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
 [data-theme=dark]{color-scheme:dark;--bg:#211e1a;--paper:#2b2722;--soft:#393229;--ink:#f2e9dc;--muted:#b8aa98;--line:#494034;--brown:#c2a17e;--deep:#e2c6a5;--accent:#d7a977}
@@ -61,17 +61,49 @@ footer{display:flex;justify-content:space-between;gap:18px;padding:20px 0 28px;b
 .photo-viewer-close{position:absolute;top:10px;right:10px;display:grid;place-items:center;width:38px;height:38px;border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--ink);font-size:23px;line-height:1;cursor:pointer;transition:transform .2s,border-color .2s}
 .photo-viewer-close:hover{transform:rotate(90deg);border-color:var(--accent)}
 @media(max-width:480px){.photo-viewer{padding:23px 18px;border-radius:22px}.photo-viewer img{width:min(74vw,330px)}}
+.js .reveal{filter:blur(5px);will-change:opacity,transform,filter;transition:opacity .7s cubic-bezier(.2,.75,.25,1),transform .7s cubic-bezier(.2,.75,.25,1),filter .7s ease}
+.js .reveal.in{filter:none}
+.js .section-head.reveal h2,.js .reveal .kicker,.js .abouttext.reveal p{opacity:0;transform:translateY(13px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.75,.25,1)}
+.js .section-head.reveal.in h2,.js .reveal.in .kicker,.js .abouttext.reveal.in p{opacity:1;transform:translateY(0);transition-delay:.12s}
+.js .abouttext.reveal.in p:nth-child(2){transition-delay:.2s}.js .abouttext.reveal.in p:nth-child(3){transition-delay:.28s}
+.js .cards>.reveal:nth-child(2),.js .education-grid>.reveal:nth-child(2){transition-delay:.1s}.js .cards>.reveal:nth-child(3){transition-delay:.2s}
+.build-feature{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:clamp(22px,4vw,54px);margin:20px 0 0;padding:clamp(16px,2.8vw,30px);border:1px solid var(--line);border-radius:25px;background:linear-gradient(120deg,color-mix(in srgb,var(--paper) 96%,var(--soft)),color-mix(in srgb,#dbe8ff 23%,var(--paper)));box-shadow:0 18px 50px #3028200b}
+.build-feature-art{min-height:300px;overflow:hidden;border-radius:19px;background:#f2f6ff;box-shadow:inset 0 0 0 1px #ffffffb8}
+.build-feature-art img{display:block;width:100%;height:100%;min-height:300px;border-radius:19px;object-fit:cover;object-position:center;transition:transform .65s cubic-bezier(.2,.75,.25,1)}
+@media(hover:hover) and (pointer:fine){.build-feature:hover .build-feature-art img{transform:scale(1.035)}}
+.build-feature-copy h3{max-width:460px;margin:13px 0 12px;font-size:clamp(25px,3vw,38px);font-weight:570;letter-spacing:-.055em;line-height:1.08}
+.build-feature-copy p{max-width:490px;margin:0;color:var(--muted);font-size:13px;line-height:1.85}.build-feature-copy .tags{margin-top:20px}
+@media(max-width:820px){.build-feature{grid-template-columns:1fr}.build-feature-art,.build-feature-art img{min-height:280px}}
+@media(max-width:640px){.build-feature{gap:20px;padding:14px;border-radius:20px}.build-feature-art,.build-feature-art img{min-height:220px}.build-feature-copy h3{font-size:clamp(25px,7vw,34px)}}
+.js .reveal.skill,.js .reveal.card,.js .reveal.build-feature{transition:opacity .7s ease,filter .7s ease,transform .22s cubic-bezier(.2,.75,.25,1),border-color .22s ease,box-shadow .22s ease}
+.js .reveal.in.skill:hover,.js .reveal.in.card:hover,.js .reveal.in.build-feature:hover{transform:translateY(-4px);transition-delay:0s;border-color:var(--accent);box-shadow:0 14px 32px #654b3520}
+.filter{transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}.filter:hover{transform:translateY(-2px);box-shadow:0 8px 18px #654b351a}
+.project-showcase{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(290px,.85fr);align-items:start;gap:clamp(20px,3vw,38px);padding:clamp(16px,2.6vw,28px);border:1px solid var(--line);border-radius:25px;background:color-mix(in srgb,var(--paper) 82%,transparent);box-shadow:0 20px 55px #3028200d;backdrop-filter:blur(16px)}
+.project-preview,.project-summary{min-width:0}.project-preview-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:12px}.project-preview-head>div{display:grid;gap:5px}.project-eyebrow,.project-tech-label{color:var(--brown);font-size:9px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.project-preview-head>div>b{font-size:14px}.project-preview-head label{display:grid;gap:5px;color:var(--muted);font-size:9px;font-weight:700}.project-preview-head select{min-width:125px;padding:8px 28px 8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);font:inherit;font-size:10px;cursor:pointer}
+.project-window{display:grid;grid-template-columns:174px minmax(0,1fr);min-height:380px;overflow:hidden;border:1px solid #e5e0d8;border-radius:16px;background:#f5f4f0;color:#30251f;box-shadow:0 14px 34px #30282014;font-family:Inter,ui-sans-serif,system-ui,sans-serif}
+.project-sidebar{display:flex;min-width:0;flex-direction:column;padding:14px 10px 11px;border-right:1px solid #e9e4de;background:#fffefa}.project-brand{display:flex;align-items:center;gap:8px;padding:0 4px 12px}.project-brand>span{display:grid;width:30px;height:30px;flex:0 0 30px;place-items:center;border-radius:10px;background:linear-gradient(145deg,#9d7352,#674936);color:#fff;font:18px Georgia,serif}.project-brand b,.project-brand small{display:block}.project-brand b{overflow:hidden;font:700 9px Georgia,serif;text-overflow:ellipsis;white-space:nowrap}.project-brand small{margin-top:3px;color:#98887b;font-size:7px;letter-spacing:.1em;text-transform:uppercase}
+.project-role{display:flex;align-items:center;gap:6px;margin:0 0 9px;padding:8px;border:1px solid #e6ecdf;border-radius:8px;background:#f3f7f0;color:#527058;font-size:8px;font-weight:750}.project-role .dot{width:6px;height:6px;margin:0;flex:0 0 6px}.project-side-label{display:block;margin:10px 6px 5px;color:#a3978c;font-size:7px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.project-nav-active,.project-nav-list span{display:block;margin:2px 0;padding:7px 8px;border-radius:7px;color:#72675e;font-size:8px;font-weight:600}.project-nav-active{border:1px solid #e8e2d9;background:#f3ece3;color:#5c3f2d;font-weight:750}.project-user{display:flex;align-items:center;gap:7px;margin-top:auto;padding:10px 2px 0;border-top:1px solid #e9e4de}.project-user>span{display:grid;width:27px;height:27px;flex:0 0 27px;place-items:center;border-radius:50%;background:#e6ece4;color:#527058;font-size:8px;font-weight:800}.project-user b,.project-user small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.project-user b{font-size:8px}.project-user small{margin-top:3px;color:#7a6e65;font-size:7px}
+.project-main{min-width:0;padding:12px;background:#f5f4f0}.project-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:11px;color:#7a6e65;font-size:8px}.project-toolbar b{color:#30251f}.project-toolbar i{padding:0 4px;color:#b1a69b;font-style:normal}.project-toolbar>span:last-child{padding:5px 7px;border:1px solid #e7dfd3;border-radius:99px;background:#fffefa;color:#8b6848;font-size:7px;font-weight:700}.project-welcome{padding:13px;border:1px solid #e9e4de;border-radius:11px;background:linear-gradient(115deg,#fffefa,#f4eee6)}.project-welcome>small{color:#8b6848;font-size:7px;font-weight:750;letter-spacing:.08em;text-transform:uppercase}.project-welcome h3{margin:6px 0 4px;color:#30251f;font-size:16px;letter-spacing:-.04em}.project-welcome p{margin:0;color:#7a6e65;font-size:8px;line-height:1.5}
+.project-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:9px}.project-metrics>div{min-width:0;padding:9px;border:1px solid #e9e4de;border-radius:9px;background:#fffefa}.project-metrics span,.project-metrics b,.project-metrics small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.project-metrics span{color:#7a6e65;font-size:7px}.project-metrics b{margin:5px 0 3px;color:#30251f;font-size:10px}.project-metrics small{color:#95877c;font-size:6px}.project-modules-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:14px 1px 7px}.project-modules-heading b{font-size:9px}.project-modules-heading span{color:#8b6848;font-size:7px}.project-shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.project-shortcuts span{min-width:0;overflow:hidden;padding:8px;border:1px solid #e9e4de;border-radius:8px;background:#fffefa;color:#54483d;font-size:7px;font-weight:650;text-overflow:ellipsis;white-space:nowrap}.project-preview-note{margin:8px 1px 0;color:var(--muted);font-size:9px;line-height:1.5}
+.project-status{display:inline-flex;align-items:center;gap:7px;margin:4px 0 12px;padding:7px 10px;border:1px solid #dedfd3;border-radius:99px;background:color-mix(in srgb,#e8efe5 70%,var(--paper));color:#54745e;font-size:8px;font-weight:750;letter-spacing:.03em}.project-status .dot{width:6px;height:6px;margin:0;flex:0 0 6px}.project-summary h3{margin:0 0 9px;font-size:clamp(28px,3vw,38px);font-weight:570;letter-spacing:-.06em}.project-description{margin:0 0 18px;color:var(--muted);font-size:12px;line-height:1.75}.project-tech-label{margin-bottom:8px}.project-tech{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:19px}.project-tech span{padding:6px 8px;border:1px solid color-mix(in srgb,var(--line) 85%,transparent);border-radius:8px;background:color-mix(in srgb,var(--paper) 80%,transparent);color:var(--deep);font-size:9px;font-weight:650}.project-docs{padding-top:14px;border-top:1px solid var(--line)}.project-docs h4{margin:0 0 11px;font-size:12px}.project-doc-block+.project-doc-block{margin-top:12px}.project-doc-block>b{color:var(--brown);font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.project-doc-block ul{display:grid;gap:7px;margin:7px 0 0;padding-left:16px;color:var(--muted);font-size:10px;line-height:1.6}.project-doc-block p{margin:6px 0 0;color:var(--muted);font-size:10px;line-height:1.65}
+@media(max-width:1050px){.project-showcase{grid-template-columns:1fr}.project-summary{display:grid;grid-template-columns:1fr 1fr;column-gap:22px}.project-summary>.project-status,.project-summary>h3,.project-summary>.project-description{grid-column:1/-1}.project-summary>.project-tech-label,.project-summary>.project-tech{grid-column:1}.project-summary>.project-docs{grid-column:2;grid-row:4/7;align-self:start;margin-top:0;padding-top:0;border-top:0;border-left:1px solid var(--line);padding-left:18px}}
+@media(max-width:640px){.project-showcase{gap:22px;padding:13px;border-radius:20px}.project-preview-head{align-items:start;flex-direction:column}.project-preview-head label{width:100%}.project-preview-head select{width:100%}.project-window{grid-template-columns:minmax(0,1fr);min-height:0}.project-sidebar{display:none}.project-main{padding:10px}.project-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.project-metrics>div:last-child{grid-column:1/-1}.project-summary{display:block}.project-summary>.project-docs{margin-top:14px;padding:14px 0 0;border-top:1px solid var(--line);border-left:0;padding-left:0}.project-welcome h3{font-size:15px}}
+.field label{transition:color .2s,transform .2s}.field:focus-within label{color:var(--brown);transform:translateX(2px)}
+.field input,.field textarea{transition:border-color .2s,box-shadow .2s,transform .2s}.field input:focus,.field textarea:focus{transform:translateY(-1px)}
+.form .btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px #654b3533}.form .btn:focus-visible{outline:3px solid color-mix(in srgb,var(--accent) 65%,transparent);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.js .reveal{filter:none;will-change:auto}.js .section-head.reveal h2,.js .reveal .kicker,.js .abouttext.reveal p{opacity:1;transform:none;transition:none}}
+.project-progress-note{padding:11px;border:1px solid color-mix(in srgb,var(--accent) 28%,var(--line));border-radius:11px;background:color-mix(in srgb,var(--soft) 62%,var(--paper))}
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a><div id="progress" aria-hidden="true"></div><div class="layout">
+<a class="skip" href="#main">Skip to content</a><div id="progress" role="progressbar" aria-label="Page reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div><div class="layout">
 <aside id="sidebar" aria-label="Primary navigation">
   <div class="brand"><div class="mark" aria-hidden="true">R</div><div><b>Ritesh Kumar Baitha</b><small>MERN developer</small></div></div>
-  <div class="profile"><button class="profile-photo-button" id="profilePhotoButton" type="button" aria-label="View portrait of Ritesh Kumar Baitha"><img src="ritesh.jpeg" alt=""></button><div><b>Ritesh Kumar Baitha</b><span>Full-stack developer</span></div></div>
+  <div class="profile"><button class="profile-photo-button" id="profilePhotoButton" type="button" aria-label="View portrait of Ritesh Kumar Baitha"><img src="images/ritesh.jpeg" alt=""></button><div><b>Ritesh Kumar Baitha</b><span>Full-stack developer</span></div></div>
   <div class="nav-label">Navigate</div>
   <nav class="side-nav" aria-label="Portfolio sections">
     <a href="#home" aria-current="location"><span class="ni">⌂</span>Intro</a><a href="#about"><span class="ni">◎</span>About</a>
-    <a href="#education"><span class="ni">▤</span>Education</a><a href="#toolbox"><span class="ni">⌘</span>Toolbox</a><a href="#focus"><span class="ni">▦</span>What I build</a>
+    <a href="#education"><span class="ni">▤</span>Education</a><a href="#toolbox"><span class="ni">⌘</span>Toolbox</a><a href="#focus"><span class="ni">▦</span>What I build</a><a href="#projects"><span class="ni">▣</span>Projects</a>
     <a href="#approach"><span class="ni">↗</span>Approach</a><a href="#contact"><span class="ni">✉</span>Contact</a>
   </nav>
   <div class="sidefoot"><b><span class="dot"></span>Built with care</b>MERN stack · Thoughtful interfaces</div>
@@ -84,10 +116,10 @@ footer{display:flex;justify-content:space-between;gap:18px;padding:20px 0 28px;b
 </div><div class="headright"><div class="status"><span class="dot"></span>MERN · MongoDB · Express · React · Node</div><button class="icon theme" id="theme" type="button" aria-label="Switch to dark theme" title="Switch theme">☾</button></div></header>
 <main id="main">
 <section class="hero" id="home">
-  <div class="reveal"><div class="kicker">MERN stack · modern web applications</div><h1>Hi, I'm<br><em>Ritesh Kumar Baitha.</em></h1>
+  <div class="reveal"><div class="kicker">FULL-STACK DEVELOPMENT · PRODUCT-MINDED ENGINEERING</div><h1>Hi, I'm<br><em>Ritesh Kumar Baitha.</em></h1>
     <div class="hero-role">Full-Stack Developer</div>
     <p class="credentials">Computer Engineering Graduate <span aria-hidden="true">·</span> MERN Stack Developer</p>
-    <p class="lead">I build modern, responsive, and scalable web applications with a focus on clean code, intuitive user experiences, and practical solutions to real-world problems.</p>
+    <p class="lead">I turn ideas into clear, useful web experiences. I work across the frontend and backend to build responsive interfaces, connect reliable APIs, and structure data around real user needs — with a strong focus on maintainable code and continuous improvement.</p>
     <div class="social-links" aria-label="Social and email links">
       <a href="https://github.com/RiteshKumarBaitha320" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .9C5.9.9 1 5.8 1 11.9c0 4.9 3.2 9.1 7.6 10.6.6.1.8-.3.8-.6v-2.1c-3.1.7-3.8-1.3-3.8-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.9.1-.7.4-1.1.7-1.4-2.5-.3-5.1-1.2-5.1-5.4 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1a10.4 10.4 0 0 1 5.4 0c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.8 1.1 3 0 4.2-2.6 5.1-5.1 5.4.4.3.7.9.7 1.9v2.8c0 .3.2.7.8.6A11 11 0 0 0 23 11.9C23 5.8 18.1.9 12 .9z"/></svg>
@@ -102,18 +134,18 @@ footer{display:flex;justify-content:space-between;gap:18px;padding:20px 0 28px;b
     <div class="actions"><a class="btn primary" href="#focus">Explore what I build <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a><a class="btn secondary" href="#contact">Start a conversation</a></div>
     <div class="chips" aria-label="Core technologies"><span class="chip"><b>01</b>MongoDB</span><span class="chip"><b>02</b>Express</span><span class="chip"><b>03</b>React</span><span class="chip"><b>04</b>Node.js</span></div>
   </div>
-  <div class="visual reveal"><div class="orbit" aria-hidden="true"></div><div class="portrait"><img src="ritesh.jpeg" alt="Ritesh Kumar Baitha, MERN stack developer" fetchpriority="high"></div><div class="caption"><i class="caption-mark" aria-hidden="true">↗</i><div><b>Ideas to interface</b><span>Built with purpose and care</span></div></div></div>
+  <div class="visual reveal"><div class="orbit" aria-hidden="true"></div><div class="portrait"><img src="images/ritesh.jpeg" alt="Ritesh Kumar Baitha, MERN stack developer" fetchpriority="high"></div><div class="caption"><i class="caption-mark" aria-hidden="true">↗</i><div><b>From concept to code</b><span>Thoughtful work, detail by detail</span></div></div></div>
 </section>
 <section id="about">
-  <div class="section-head reveal"><div><div class="overline">A little about me</div><h2>Code with clarity.<br><em>Build for people.</em></h2></div><p class="note">A balanced approach to product thinking, clean implementation, and details that make an experience feel complete.</p></div>
-  <div class="about"><div class="abouttext reveal"><p>I'm a Computer Engineering graduate from Everest Engineering College and a passionate Full-Stack Developer specializing in the MERN stack.</p><p>I enjoy building modern, responsive, and user-friendly web applications, turning ideas into practical solutions. I'm driven by continuous learning, clean code, and solving real-world problems through technology.</p><p class="about-signoff">Always curious, always building, and always growing.</p></div>
-    <div class="values"><article class="value reveal"><div class="number">01</div><div><h3>End-to-end thinking</h3><p>Connect the user experience to the data and logic behind it.</p></div></article>
-      <article class="value reveal"><div class="number">02</div><div><h3>Simple, maintainable code</h3><p>Build clear foundations that are easy to understand and extend.</p></div></article>
-      <article class="value reveal"><div class="number">03</div><div><h3>Details that matter</h3><p>Responsive layouts, accessible controls, and meaningful feedback.</p></div></article></div>
+  <div class="section-head reveal"><div><div class="overline">Profile · mindset · motivation</div><h2>Code with clarity.<br><em>Build for people.</em></h2></div><p class="note">I care about the complete experience: understanding the problem, choosing a practical solution, and paying attention to the details people interact with.</p></div>
+  <div class="about"><div class="abouttext reveal"><p>I'm a Computer Engineering graduate from Everest Engineering College with a growing focus on full-stack web development. I enjoy working with the MERN stack — MongoDB, Express.js, React, and Node.js — to understand how modern applications work from the interface to the database.</p><p>I enjoy shaping modern, responsive, and user-friendly applications into practical solutions. I focus on understanding the requirement, writing clear code, and improving each feature through testing and iteration. Continuous learning keeps me curious about better ways to solve real problems with technology.</p><p class="about-signoff">Curious by nature. Deliberate in practice. Always learning.</p></div>
+    <div class="values"><article class="value reveal"><div class="number">01</div><div><h3>End-to-end thinking</h3><p>Think beyond individual screens and consider how the interface, API, and data work together.</p></div></article>
+      <article class="value reveal"><div class="number">02</div><div><h3>Simple, maintainable code</h3><p>Prefer readable, organised code that makes future changes easier and safer.</p></div></article>
+      <article class="value reveal"><div class="number">03</div><div><h3>Details that matter</h3><p>Pay attention to mobile layouts, accessible interactions, loading states, and useful feedback.</p></div></article></div>
   </div>
 </section>
 <section id="education">
-  <div class="section-head reveal"><div><div class="overline">Academic foundation</div><h2>Learning that shaped<br><em>how I build.</em></h2></div><p class="note">A foundation in computer engineering, with a broad academic background and a curiosity that keeps growing.</p></div>
+  <div class="section-head reveal"><div><div class="overline">Academic foundation</div><h2>The foundation behind<br><em>how I build.</em></h2></div><p class="note">Computer Engineering gave me a foundation in programming, systems, problem-solving, and the fundamentals behind modern software.</p></div>
   <div class="education-grid">
     <article class="education-card reveal">
       <div class="education-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m2 12 14-8 14 8-14 8zM8 16v7c5 4 11 4 16 0v-7M30 12v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -121,12 +153,12 @@ footer{display:flex;justify-content:space-between;gap:18px;padding:20px 0 28px;b
     </article>
     <article class="education-card reveal">
       <div class="education-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 5h17a5 5 0 0 1 5 5v17H10a5 5 0 0 1-5-5zM5 22a5 5 0 0 1 5-5h17M11 10h10M11 13h8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div><span class="education-level">Higher Secondary Education (+2)</span><h3>Science and Technology</h3><p>Nepal Mega College <span>· Higher Secondary Level</span></p></div><span class="education-index">02</span>
+      <div><span class="education-level">Higher Secondary Education (+2)</span><h3>Science</h3><p>Nepal Mega College <span>· Higher Secondary Level</span></p></div><span class="education-index">02</span>
     </article>
   </div>
 </section>
 <section id="toolbox">
-  <div class="section-head reveal"><div><div class="overline">The toolbox</div><h2>A practical <em>full-stack</em> toolkit.</h2></div><p class="note">The technologies and fundamentals I use to move from interface to database and back.</p></div>
+  <div class="section-head reveal"><div><div class="overline">Technologies & tools</div><h2>A practical <em>full-stack</em> toolkit.</h2></div><p class="note">My current toolkit spans interface development, server-side JavaScript, data storage, and collaborative development workflows.</p></div>
   <div class="filters" role="group" aria-label="Filter technologies"><button class="filter" data-filter="all" aria-pressed="true">All skills</button><button class="filter" data-filter="frontend" aria-pressed="false">Frontend</button><button class="filter" data-filter="backend" aria-pressed="false">Backend</button><button class="filter" data-filter="data" aria-pressed="false">Data</button><button class="filter" data-filter="workflow" aria-pressed="false">Workflow</button></div>
   <div class="skills">
     <article class="skill reveal" data-category="data"><div class="symbol mongo" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3c5 6 7 10 5.3 15.2-1 3.1-3.6 5.6-5.3 9.8-1.8-4.2-4.3-6.7-5.3-9.8C9 13 11 8.8 16 3Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 10v16" fill="none" stroke="currentColor" stroke-width="2"/></svg></div><div><h3>MongoDB</h3><p>Document database</p></div></article>
@@ -142,21 +174,57 @@ footer{display:flex;justify-content:space-between;gap:18px;padding:20px 0 28px;b
   </div>
 </section>
 <section id="focus">
-  <div class="section-head reveal"><div><div class="overline">What I build</div><h2>From first sketch<br>to <em>finished product.</em></h2></div><p class="note">Full-stack building blocks that work together to make a product useful, reliable, and pleasant to use.</p></div>
+  <div class="section-head reveal"><div><div class="overline">What I build</div><h2>From first sketch<br>to <em>finished product.</em></h2></div><p class="note">I’m interested in building the parts of an application as one connected experience: an interface, logic, and data that make sense together.</p></div>
   <div class="cards">
-    <article class="card reveal"><div class="card-icon">▤</div><h3>Full-stack products</h3><p>Responsive applications with connected interfaces, server logic, and data models.</p><div class="tags"><span>React</span><span>Node.js</span><span>MongoDB</span></div></article>
-    <article class="card reveal"><div class="card-icon">◇</div><h3>Backends & APIs</h3><p>Structured endpoints and server-side logic designed to keep application data moving cleanly.</p><div class="tags"><span>Express</span><span>REST</span><span>Node.js</span></div></article>
-    <article class="card reveal"><div class="card-icon">▣</div><h3>Polished interfaces</h3><p>Accessible, responsive UI with clear hierarchy and thoughtful interaction states.</p><div class="tags"><span>React</span><span>CSS</span><span>Accessibility</span></div></article>
+    <article class="card reveal"><div class="card-icon">▤</div><h3>Full-stack products</h3><p>End-to-end web applications that connect a responsive React interface to backend services and structured data.</p><div class="tags"><span>React</span><span>Node.js</span><span>MongoDB</span></div></article>
+    <article class="card reveal"><div class="card-icon">◇</div><h3>Backends & APIs</h3><p>Backend routes, validation, and application logic that help the frontend communicate with data consistently.</p><div class="tags"><span>Express</span><span>REST</span><span>Node.js</span></div></article>
+    <article class="card reveal"><div class="card-icon">▣</div><h3>Polished interfaces</h3><p>Interfaces designed around clear navigation, readable content, responsive layouts, and useful interaction feedback.</p><div class="tags"><span>React</span><span>CSS</span><span>Accessibility</span></div></article>
   </div>
+  <figure class="build-feature reveal">
+    <div class="build-feature-art"><img src="images/3dimage.png" alt="Illustration of a developer working on a laptop with code and web interface symbols"></div>
+    <figcaption class="build-feature-copy"><span class="overline">Design · code · experience</span><h3>Thoughtful interfaces. Connected systems. Useful outcomes.</h3><p>My favourite part of full-stack development is making the pieces work together: a clear user journey, a responsive interface, well-organised server logic, and data structures that support the feature.</p><div class="tags"><span>Responsive UI</span><span>REST APIs</span><span>MERN stack</span></div></figcaption>
+  </figure>
+</section>
+<section id="projects">
+  <div class="section-head reveal"><div><div class="overline">Selected project</div><h2>Building for a real<br><em>school community.</em></h2></div><p class="note">A full-stack school website and role-based portal, with a responsive dashboard experience for school teams and families.</p></div>
+  <article class="project-showcase reveal">
+    <div class="project-preview">
+      <div class="project-preview-head"><div><span class="project-eyebrow">SMARTSCHOOL · ROLE DASHBOARDS</span><b>Interactive dashboard preview</b></div><label for="projectRole">Preview role<select id="projectRole"><option value="school_admin">School Admin</option><option value="super_admin">Super Admin</option><option value="teacher">Teacher</option><option value="accountant">Accountant</option><option value="parent">Parent</option><option value="student">Student</option></select></label></div>
+      <div class="project-window" role="img" aria-label="Simulated dashboard layout for the selected SmartSchool role. No live school records are displayed.">
+        <div class="project-sidebar" aria-hidden="true">
+          <div class="project-brand"><span>N</span><div><b>New Modern School</b><small>School portal</small></div></div>
+          <div class="project-role"><span class="dot"></span><span id="projectSidebarRole">School Admin workspace</span></div>
+          <span class="project-side-label">Workspace</span><span class="project-nav-active">▦ &nbsp; Overview</span>
+          <span class="project-side-label">Role modules</span><div class="project-nav-list" id="projectNavList"><span>Students</span><span>Parents &amp; guardians</span><span>Teachers &amp; staff</span><span>Classes &amp; sections</span></div>
+          <div class="project-user"><span>SA</span><div><b id="projectUser">School Admin Preview</b><small>Preview account</small></div></div>
+        </div>
+        <div class="project-main">
+          <div class="project-toolbar"><span><b id="projectBreadcrumb">School Admin</b> <i>/</i> Overview</span><span>Local preview</span></div>
+          <div class="project-welcome"><small>New Modern School · Kuleshwor, Kathmandu</small><h3 id="projectGreeting">Welcome to your workspace.</h3><p>Role-specific dashboard layout preview.</p></div>
+          <div class="project-metrics"><div><span>Account status</span><b>Preview</b><small>Simulated local account</small></div><div><span>Workspace</span><b id="projectRoleName">School Admin</b><small>Role-based layout</small></div><div><span>School records</span><b>Not connected</b><small>No live records shown</small></div></div>
+          <div class="project-modules-heading"><b>Your workspace</b><span id="projectShortcutCount">4 shortcuts</span></div>
+          <div class="project-shortcuts" id="projectShortcuts"><span>Students</span><span>Parents &amp; guardians</span><span>Teachers &amp; staff</span><span>Classes &amp; sections</span></div>
+        </div>
+      </div>
+      <p class="project-preview-note">Preview uses a simulated role account and displays no live school records.</p>
+    </div>
+    <div class="project-summary">
+      <div class="project-status"><span class="dot"></span>Core portal built · Data modules in progress</div>
+      <h3>SmartSchool</h3>
+      <p class="project-description">A responsive school website and management portal for New Modern School, Kuleshwor. Each account is routed to a workspace based on its server-assigned role.</p>
+      <div class="project-docs"><h4>Project documentation</h4><div class="project-doc-block"><b>Implemented</b><ul><li>Public school pages, parent registration, and admission and visit requests stored through the API.</li><li>JWT and bcrypt authentication with protected workspaces for six roles.</li><li>Super Admin account management for creating users, assigning roles, and updating account status.</li></ul></div><div class="project-doc-block project-progress-note"><b>Still in progress</b><p>SmartSchool is an active build, not a finished school management system. The six dashboard layouts, authentication, Super Admin user management, and admission requests are in place. Live student, class, attendance, fee, and results workflows still need their protected APIs and data connections. Next, I’m completing the core records, connecting these modules, and verifying each role’s end-to-end flows.</p></div></div>
+      <div class="project-tech-label">Built with</div><div class="project-tech" aria-label="Technologies used"><span>React 19</span><span>Vite</span><span>React Router</span><span>Node.js</span><span>Express</span><span>MongoDB · Mongoose</span><span>JWT · bcrypt</span><span>Zod</span><span>Lucide React</span><span>CSS</span></div>
+    </div>
+  </article>
 </section>
 <section id="approach">
-  <div class="section-head reveal"><div><div class="overline">How I approach a build</div><h2>A clear path from <em>idea</em> to launch.</h2></div><p class="note">Good engineering starts by understanding the problem, then making each part fit together.</p></div>
-  <div class="steps reveal"><article class="step"><div class="step-no">01 <span></span></div><h3>Understand the need</h3><p>Clarify who the product serves, what matters most, and what a successful first version needs.</p></article>
-    <article class="step"><div class="step-no">02 <span></span></div><h3>Build the foundation</h3><p>Shape the data and API, then connect them to a clear and responsive user experience.</p></article>
-    <article class="step"><div class="step-no">03 <span></span></div><h3>Polish the experience</h3><p>Refine states, accessibility, and responsive behavior so the product feels complete.</p></article></div>
+  <div class="section-head reveal"><div><div class="overline">My development process</div><h2>A clear path from <em>idea</em> to launch.</h2></div><p class="note">I follow a practical workflow: understand the user and the problem first, then build, test, and refine the solution in manageable steps.</p></div>
+  <div class="steps reveal"><article class="step"><div class="step-no">01 <span></span></div><h3>Understand the need</h3><p>Identify the intended users, the core problem, and the essential requirements before choosing an implementation.</p></article>
+    <article class="step"><div class="step-no">02 <span></span></div><h3>Build the foundation</h3><p>Plan the data model and API contract, then build an interface that communicates with the backend cleanly.</p></article>
+    <article class="step"><div class="step-no">03 <span></span></div><h3>Polish the experience</h3><p>Test key flows, handle edge cases, and refine responsive behaviour, accessibility, and feedback.</p></article></div>
 </section>
 <section id="contact">
-  <div class="contact reveal"><div class="contactcopy"><div class="overline">Have something in mind?</div><h2>Let's make it <em>real.</em></h2><p>Share a little about what you are building or the problem you want to solve. I would love to hear about it.</p><div class="contact-links"><a href="mailto:iamriteshkumarbaitha@gmail.com"><span aria-hidden="true">✉</span>iamriteshkumarbaitha@gmail.com</a><a href="tel:+9779864530842"><span aria-hidden="true">☎</span>+977 9864530842</a><a href="https://github.com/RiteshKumarBaitha320" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">GH</span>GitHub profile</a><a href="https://www.linkedin.com/in/ritesh-kumar-baitha-846846247/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">in</span>LinkedIn profile</a></div></div>
+  <div class="contact"><div class="contactcopy"><div class="overline">Let’s connect</div><h2>Let's make it <em>real.</em></h2><p>Have an idea, a product challenge, or an opportunity to collaborate? Send me a message. I’m always open to meaningful conversations and opportunities to learn, contribute, and build.</p><div class="contact-links"><a href="mailto:iamriteshkumarbaitha@gmail.com"><span aria-hidden="true">✉</span>iamriteshkumarbaitha@gmail.com</a><a href="tel:+9779864530842"><span aria-hidden="true">☎</span>+977 9864530842</a><a href="https://github.com/RiteshKumarBaitha320" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">GH</span>GitHub profile</a><a href="https://www.linkedin.com/in/ritesh-kumar-baitha-846846247/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">in</span>LinkedIn profile</a></div></div>
     <form class="form" id="contactForm" data-recipient="iamriteshkumarbaitha@gmail.com"><div class="field"><label for="senderName">Your name</label><input id="senderName" name="name" autocomplete="name" placeholder="How should I address you?" required></div>
       <div class="field"><label for="senderEmail">Your email</label><input id="senderEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
       <div class="field"><label for="message">A few details</label><textarea id="message" name="message" placeholder="Tell me a little about your idea..." required></textarea></div>
@@ -164,10 +232,10 @@ footer{display:flex;justify-content:space-between;gap:18px;padding:20px 0 28px;b
     </form>
   </div>
 </section>
-<footer><span>© <span id="year"></span> <b>Ritesh Kumar Baitha</b> · Built with intention.</span><a href="#home">Back to the beginning ↑</a></footer>
+<footer><span>© <span id="year"></span> <b>Ritesh Kumar Baitha</b> · Designed with care · Developed with curiosity.</span><a href="#home">Back to the beginning ↑</a></footer>
 </main></div></div>
 <button class="icon" id="backTop" type="button" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5m-7 7 7-7 7 7"/></svg></button><div class="toast" id="toast" role="status" aria-live="polite"></div>
-<dialog class="photo-viewer" id="photoViewer" aria-labelledby="photoViewerName"><button class="photo-viewer-close" id="photoViewerClose" type="button" aria-label="Close photo viewer">×</button><img src="ritesh.jpeg" alt="Portrait of Ritesh Kumar Baitha"><p id="photoViewerName">Ritesh Kumar Baitha</p></dialog>
+<dialog class="photo-viewer" id="photoViewer" aria-labelledby="photoViewerName"><button class="photo-viewer-close" id="photoViewerClose" type="button" aria-label="Close photo viewer">×</button><img src="images/ritesh.jpeg" alt="Portrait of Ritesh Kumar Baitha"><p id="photoViewerName">Ritesh Kumar Baitha</p></dialog>
 <script>
 (function(){
   "use strict";
@@ -190,15 +258,30 @@ footer{display:flex;justify-content:space-between;gap:18px;padding:20px 0 28px;b
   document.querySelectorAll(".filter").forEach(function(btn){btn.addEventListener("click",function(){var filter=btn.dataset.filter;document.querySelectorAll(".filter").forEach(function(x){x.setAttribute("aria-pressed",String(x===btn))});document.querySelectorAll(".skill").forEach(function(card){card.classList.toggle("hidden",filter!=="all"&&card.dataset.category!==filter)})})});
   var links=Array.from(document.querySelectorAll(".side-nav a"));
   if("IntersectionObserver"in window){
-    var reveals=new IntersectionObserver(function(entries,observer){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");observer.unobserve(e.target)}})},{threshold:.12,rootMargin:"0px 0px -30px 0px"});
+    var reveals=new IntersectionObserver(function(entries){entries.forEach(function(e){e.target.classList.toggle("in",e.isIntersecting)})},{threshold:.12,rootMargin:"0px 0px -30px 0px"});
     document.querySelectorAll(".reveal").forEach(function(el){reveals.observe(el)});
     var active=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting)links.forEach(function(a){if(a.hash==="#"+e.target.id)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current")})})},{rootMargin:"-28% 0px -62% 0px"});
     document.querySelectorAll("main section[id]").forEach(function(s){active.observe(s)});
   }else document.querySelectorAll(".reveal").forEach(function(el){el.classList.add("in")});
+  var projectRole=document.getElementById("projectRole");
+  if(projectRole){
+    var projectRoleViews={
+      super_admin:{name:"Super Admin",modules:["User management","Roles & permissions","School settings","Audit logs"]},
+      school_admin:{name:"School Admin",modules:["Students","Parents & guardians","Teachers & staff","Classes & sections"]},
+      teacher:{name:"Teacher",modules:["My classes & subjects","Student lists","Attendance","Homework"]},
+      accountant:{name:"Accountant",modules:["Fee structures","Student fee records","Pending payments","Payment verification"]},
+      parent:{name:"Parent",modules:["My children","Attendance","Fees & balances","Online payments"]},
+      student:{name:"Student",modules:["My profile","Attendance","Homework","Results & report cards"]}
+    };
+    function renderProjectLabels(container,labels){container.replaceChildren();labels.forEach(function(label){var item=document.createElement("span");item.textContent=label;container.appendChild(item)})}
+    function updateProjectPreview(){var view=projectRoleViews[projectRole.value];if(!view)return;document.getElementById("projectSidebarRole").textContent=view.name+" workspace";document.getElementById("projectBreadcrumb").textContent=view.name;document.getElementById("projectRoleName").textContent=view.name;document.getElementById("projectGreeting").textContent="Welcome to your workspace.";document.getElementById("projectUser").textContent=view.name+" Preview";document.getElementById("projectShortcutCount").textContent=view.modules.length+" shortcuts";renderProjectLabels(document.getElementById("projectNavList"),view.modules);renderProjectLabels(document.getElementById("projectShortcuts"),view.modules)}
+    projectRole.addEventListener("change",updateProjectPreview);updateProjectPreview();
+  }
   var progress=document.getElementById("progress"),backTop=document.getElementById("backTop");
-  function scroll(){var max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+"%";backTop.classList.toggle("visible",scrollY>500)}
+  function scroll(){var max=document.documentElement.scrollHeight-innerHeight,percent=max>0?Math.round(scrollY/max*100):0;progress.style.width=percent+"%";progress.setAttribute("aria-valuenow",String(percent));backTop.classList.toggle("visible",scrollY>500)}
   addEventListener("scroll",scroll,{passive:true});scroll();backTop.addEventListener("click",function(){scrollTo({top:0,behavior:"smooth"})});document.getElementById("year").textContent=new Date().getFullYear();
-  document.getElementById("contactForm").addEventListener("submit",function(e){e.preventDefault();var f=e.currentTarget;if(!f.reportValidity())return;var name=f.elements.name.value.trim(),email=f.elements.email.value.trim(),msg=f.elements.message.value.trim(),to=f.dataset.recipient||"",subject=encodeURIComponent("Portfolio inquiry for Ritesh Kumar Baitha"),content=encodeURIComponent("Hi Ritesh,\n\n"+msg+"\n\n— "+name+"\n"+email);location.href="mailto:"+to+"?subject="+subject+"&body="+content;toast.textContent="Your email app is ready with the message.";toast.classList.add("visible");clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove("visible")},3800);f.reset()});
+  function showToast(message){toast.textContent=message;toast.classList.add("visible");clearTimeout(timer);timer=setTimeout(function(){toast.classList.remove("visible")},3800)}
+  document.getElementById("contactForm").addEventListener("submit",function(e){e.preventDefault();var f=e.currentTarget;if(!f.reportValidity())return;var name=f.elements.name.value.trim(),email=f.elements.email.value.trim(),msg=f.elements.message.value.trim(),to=f.dataset.recipient||"",subject=encodeURIComponent("Portfolio inquiry for Ritesh Kumar Baitha"),content=encodeURIComponent("Hi Ritesh,\n\n"+msg+"\n\n— "+name+"\n"+email);location.href="mailto:"+to+"?subject="+subject+"&body="+content;showToast("Your email app is ready with the message.");f.reset()});
 })();
 </script>
 </body>
